@@ -1,0 +1,531 @@
+<!DOCTYPE html>
+
+<html lang="vi"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Sơn Giả Gỗ Lotus - Kiến Tạo Vẻ Đẹp Đẳng Cấp</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700;800&amp;family=Be+Vietnam+Pro:wght@400;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "primary-fixed-dim": "#a2c9c2",
+                    "on-secondary": "#ffffff",
+                    "on-error-container": "#93000a",
+                    "primary": "#3a7d6e", // New brand teal/green
+                    "outline": "#70827f",
+                    "on-primary-container": "#b0d4cd",
+                    "surface-variant": "#e0e4e2",
+                    "surface-tint": "#3a7d6e",
+                    "inverse-primary": "#a2c9c2",
+                    "surface-container-highest": "#e2e2e2",
+                    "surface-dim": "#dadada",
+                    "surface-container-low": "#f3f3f4",
+                    "on-tertiary": "#ffffff",
+                    "on-secondary-fixed": "#3b0900",
+                    "tertiary": "#003909",
+                    "on-tertiary-container": "#77c772",
+                    "tertiary-fixed": "#a3f69c",
+                    "on-error": "#ffffff",
+                    "on-background": "#1a1c1c",
+                    "secondary": "#f48231", // New brand vibrant orange
+                    "outline-variant": "#becdc9",
+                    "on-tertiary-fixed-variant": "#005312",
+                    "surface-container": "#eeeeee",
+                    "primary-container": "#2c5d52",
+                    "secondary-fixed": "#ffdbd1",
+                    "on-secondary-container": "#541100",
+                    "error": "#ba1a1a",
+                    "inverse-surface": "#2f3131",
+                    "on-surface": "#1a1c1c",
+                    "inverse-on-surface": "#f0f1f1",
+                    "surface-bright": "#f9f9f9",
+                    "error-container": "#ffdad6",
+                    "surface-container-lowest": "#ffffff",
+                    "surface-container-high": "#e8e8e8",
+                    "on-tertiary-fixed": "#002204",
+                    "secondary-container": "#f48231",
+                    "on-primary-fixed-variant": "#2c5d52",
+                    "on-surface-variant": "#41504d",
+                    "on-secondary-fixed-variant": "#862200",
+                    "surface": "#f9f9f9",
+                    "primary-fixed": "#bce6df",
+                    "on-primary-fixed": "#0e2c26"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "stack-md": "1rem",
+                    "gutter": "1rem",
+                    "stack-xs": "0.25rem",
+                    "stack-sm": "0.5rem",
+                    "section-padding": "4rem",
+                    "container-max": "1280px",
+                    "card-gap": "1rem"
+            },
+            "fontFamily": {
+                    "label-sm": ["Be Vietnam Pro"],
+                    "product-title": ["Be Vietnam Pro"],
+                    "body-md": ["Be Vietnam Pro"],
+                    "headline-lg": ["Montserrat"],
+                    "price-lg": ["Montserrat"],
+                    "headline-lg-mobile": ["Montserrat"],
+                    "display-lg": ["Montserrat"]
+            },
+            "fontSize": {
+                    "label-sm": ["12px", {"lineHeight": "1", "letterSpacing": "0.05em", "fontWeight": "700"}],
+                    "product-title": ["18px", {"lineHeight": "1.4", "fontWeight": "600"}],
+                    "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "headline-lg": ["32px", {"lineHeight": "1.2", "fontWeight": "700"}],
+                    "price-lg": ["24px", {"lineHeight": "1", "fontWeight": "700"}],
+                    "headline-lg-mobile": ["24px", {"lineHeight": "1.2", "fontWeight": "700"}],
+                    "display-lg": ["48px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "800"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .flash-sale-gradient {
+            background: linear-gradient(90deg, #f48231 0%, #d8691a 100%);
+        }
+        .glass-card {
+            background: rgba(255, 255, 255, 0.85);
+            backdrop-filter: blur(8px);
+        }
+        .price-slash {
+            text-decoration-thickness: 2px;
+        }
+    </style>
+</head>
+<body class="bg-background text-on-surface font-body-md">
+<!-- Flash Sale Header -->
+<header class="sticky top-0 z-[100] bg-surface dark:bg-inverse-surface shadow-sm">
+<div class="flash-sale-gradient py-2 overflow-hidden relative">
+<div class="max-w-container-max mx-auto px-4 flex justify-between items-center text-on-secondary">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">bolt</span>
+<span class="font-headline-lg text-sm md:text-base tracking-widest uppercase italic">Flash Sale Kết Thúc Sau:</span>
+</div>
+<div class="flex gap-2">
+<div class="bg-primary-container/30 px-3 py-1 rounded-lg shadow-inner flex flex-col items-center min-w-[3rem]">
+<span class="font-headline-lg text-lg text-white">00</span>
+<span class="text-[10px] uppercase font-bold opacity-70">Giờ</span>
+</div>
+<span class="font-bold text-xl self-center">:</span>
+<div class="bg-primary-container/30 px-3 py-1 rounded-lg shadow-inner flex flex-col items-center min-w-[3rem]">
+<span class="font-headline-lg text-lg text-white">15</span>
+<span class="text-[10px] uppercase font-bold opacity-70">Phút</span>
+</div>
+<span class="font-bold text-xl self-center">:</span>
+<div class="bg-primary-container/30 px-3 py-1 rounded-lg shadow-inner flex flex-col items-center min-w-[3rem]">
+<span class="font-headline-lg text-lg text-white">30</span>
+<span class="text-[10px] uppercase font-bold opacity-70">Giây</span>
+</div>
+</div>
+</div>
+</div>
+<nav class="flex justify-between items-center w-full px-4 md:px-gutter max-w-container-max mx-auto h-20">
+<div class="flex items-center gap-4">
+<img alt="Lotus Logo" class="h-12 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/ADBb0ugvN8haWQ9uzozUdK3iOyL752CD05Qr5t1tfNkEFO798wIoUkDM8BEcku0DYRd5AmhITMWUUlntzwzuPz15UsBaOq4QAfGQPX8iy0EX5xp_7PmjPcbI_LzPN1d5uNoajrcRLtkj_Sg9GXk20PTGooeDGvplB3BrZDUgCr6lM68YB-RC4m9daY-AZZwbJYo41pAbCSN5VK1np5ixCmiecuTTZmuUcRiCZK_NAiRTia6CEqpVo2qCACWdh-6sCiud-KsfUZMg7IhAKw"/>
+<div class="hidden lg:flex flex-col">
+<span class="font-display-lg text-product-title text-primary uppercase tracking-wider leading-none">Lotus Paint</span>
+<span class="text-[10px] text-on-surface-variant font-bold tracking-[0.2em] uppercase">Premium Coating Solutions</span>
+</div>
+</div>
+<div class="hidden md:flex flex-1 max-w-md mx-8">
+<div class="relative w-full">
+<input class="w-full bg-surface-container border-none rounded-full py-2 pl-4 pr-10 focus:ring-2 focus:ring-secondary" placeholder="Tìm kiếm sản phẩm sơn giả gỗ..." type="text"/>
+<span class="material-symbols-outlined absolute right-3 top-1/2 -translate-y-1/2 text-on-surface-variant">search</span>
+</div>
+</div>
+<div class="flex items-center gap-6">
+<div class="hidden md:flex gap-4">
+<a class="text-primary font-bold border-b-2 border-primary pb-1 font-label-sm uppercase" href="#">Sản Phẩm</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors font-label-sm uppercase" href="#">Công Trình</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors font-label-sm uppercase" href="#">Hướng Dẫn</a>
+</div>
+<div class="flex items-center gap-3">
+<button class="relative hover:bg-surface-container-low p-2 rounded-full transition-colors active:scale-95">
+<span class="material-symbols-outlined">shopping_cart</span>
+<span class="absolute top-0 right-0 bg-secondary text-white text-[10px] rounded-full w-5 h-5 flex items-center justify-center font-bold">3</span>
+</button>
+<button class="bg-secondary text-white px-6 py-2 rounded-full font-label-sm uppercase shadow-lg shadow-secondary/20 hover:scale-105 active:scale-95 transition-all">Mua Ngay</button>
+</div>
+</div>
+</nav>
+</header>
+<!-- Hero Section -->
+<section class="relative min-h-[85vh] flex items-center overflow-hidden">
+<div class="absolute inset-0 z-0">
+<img alt="Luxury Villa" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida/ADBb0uibjrPkbicVEglAx8eLwJ8EACbkutQJ8XfKq4XfMBLbhNfCIvP-rFGl8LfNaCh1xx6j_fPqXYTvqpJqtUagJtXW-eQFhaBd9DE0crn5FNVQA-vbAtrfLUHm6a9mL3IazRKotQo1-9txGHujkIB2Ylsxf69-kjsURbFWDb2XsmkNplMF72TktM8GBvlh13YsSwyFl941XSCYM_Rr8Z9UUb2-ix_WO_qRA_PRvxGkclCZfPba9S4p9ZjNOLw"/>
+<div class="absolute inset-0 bg-gradient-to-r from-primary/90 via-primary/40 to-transparent"></div>
+</div>
+<div class="relative z-10 max-w-container-max mx-auto px-4 w-full pt-12 pb-24">
+<div class="max-w-2xl">
+<div class="flex flex-wrap gap-2 mb-6">
+<span class="bg-secondary text-on-secondary px-3 py-1 rounded-full text-label-sm flex items-center gap-1 shadow-md">
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">stars</span>
+                    BÁN CHẠY NHẤT
+                </span>
+<span class="bg-primary-container text-on-primary-container border border-on-primary-container/30 px-3 py-1 rounded-full text-label-sm flex items-center gap-1 shadow-md">
+<span class="material-symbols-outlined text-sm">verified</span>
+                    HÀNG CHÍNH HÃNG 100%
+                </span>
+</div>
+<h1 class="font-display-lg text-on-primary mb-6 leading-tight">
+                Sơn Giả Gỗ Lotus <br/>
+<span class="text-secondary">Kiến Tạo Vẻ Đẹp Villa</span>
+</h1>
+<p class="text-on-primary-container font-body-md mb-8 text-lg max-w-lg">
+                Giải pháp biến mọi bề mặt kim loại, xi măng thành vân gỗ tự nhiên sang trọng. Chống tia UV, bền màu 10 năm.
+            </p>
+<div class="glass-card p-6 rounded-2xl inline-flex flex-col gap-4 shadow-2xl border border-white/20">
+<div class="flex items-center gap-4">
+<div class="flex flex-col">
+<span class="text-on-surface-variant text-sm font-bold line-through price-slash">350.000đ</span>
+<span class="text-primary font-price-lg text-4xl">280.000đ</span>
+</div>
+<div class="bg-secondary text-white px-3 py-1 rounded-lg font-bold text-xl animate-pulse">
+                        -20%
+                    </div>
+</div>
+<button class="bg-secondary text-on-secondary w-full py-4 rounded-xl font-headline-lg-mobile uppercase tracking-widest shadow-xl shadow-secondary/30 hover:brightness-110 active:scale-95 transition-all">
+                    NHẬN ƯU ĐÃI NGAY
+                </button>
+<p class="text-center text-on-surface-variant text-xs font-semibold uppercase italic">Hỗ trợ giao hàng toàn quốc - Kiểm tra hàng trước khi thanh toán</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Product Grid Section -->
+<section class="py-section-padding px-4 bg-surface-container-low">
+<div class="max-w-container-max mx-auto">
+<div class="flex justify-between items-end mb-12">
+<div>
+<h2 class="font-display-lg text-primary text-3xl md:text-4xl uppercase mb-2">SẢN PHẨM NỔI BẬT</h2>
+<div class="h-1.5 w-32 bg-secondary rounded-full"></div>
+</div>
+<a class="text-primary font-bold flex items-center gap-1 hover:gap-3 transition-all" href="#">Xem tất cả <span class="material-symbols-outlined">chevron_right</span></a>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-2 gap-gutter">
+<!-- Card A -->
+<div class="group bg-surface-container-lowest rounded-3xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-500 border border-outline-variant">
+<div class="relative overflow-hidden h-[300px]">
+<img alt="Metal Wood Effect" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" src="https://lh3.googleusercontent.com/aida/ADBb0ugTELvxK2JvOS7geWxUcrYj4D6qMT-ybF6Rtgcur9MRKpt_IrerpR5B6xtyqmIrtXVQKrzSxvQ5n9NkklyFb-Plulm5C9-DFd53bDER0NV_2SN1AyUpiK55Fval96pyp7yzBOGL4fe0paQ2hTKoLxtmdMZEAi1Ehe0kV7VXhK56NTryh9g-Os2jL--vKGPM1a5yRFPgfsIEEOagwT0vU0VGNdFHC_Vk2LGHWpag1ADgaKelIVI6tC-TIg"/>
+<div class="absolute top-4 left-4">
+<span class="bg-secondary text-white px-4 py-1.5 rounded-full text-label-sm font-bold shadow-lg uppercase">Bán Chạy</span>
+</div>
+<button class="absolute top-4 right-4 w-10 h-10 bg-white/80 backdrop-blur rounded-full flex items-center justify-center text-secondary shadow-md hover:bg-secondary hover:text-white transition-colors">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">favorite</span>
+</button>
+</div>
+<div class="p-8">
+<div class="flex justify-between items-start mb-4">
+<h3 class="font-product-title text-2xl text-primary max-w-[70%]">Sơn Giả Gỗ Trên Kim Loại</h3>
+<div class="flex items-center gap-1 bg-primary/10 text-primary px-2 py-1 rounded-md">
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="text-xs font-bold">4.9</span>
+</div>
+</div>
+<div class="flex items-center gap-4 text-on-surface-variant mb-6 text-sm">
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-base">shopping_bag</span> Đã bán 2.5k+</span>
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-base">verified_user</span> 10 năm bảo hành</span>
+</div>
+<div class="flex items-center justify-between gap-4">
+<div>
+<span class="block text-on-surface-variant text-xs line-through">420.000đ</span>
+<span class="text-primary font-price-lg text-2xl">335.000đ</span>
+</div>
+<button class="flex items-center gap-2 bg-secondary text-white px-6 py-3 rounded-xl font-bold hover:brightness-110 transition-colors active:scale-95">
+<span class="material-symbols-outlined">add_shopping_cart</span>
+                            Thêm vào giỏ
+                        </button>
+</div>
+</div>
+</div>
+<!-- Card B -->
+<div class="group bg-surface-container-lowest rounded-3xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-500 border border-outline-variant">
+<div class="relative overflow-hidden h-[300px]">
+<img alt="Cement Wood Effect" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" src="https://lh3.googleusercontent.com/aida/ADBb0uivd1-j4Y-t4aS2Cdg1Wh5_vZGyevCntzHvattK-gyNw3vRQ7cZgCnQrfPEMVvX7kF3FNyGO1SqNEefQouPDF2FqpniTXXT1gGNfaadtqqIevM4gFWTJD6sPaUoxwnTPnR0IgAilZlS9bKnVzu0XSRuuJFnGCTffFpPa5EdoXEyi1DPFIUKp8WhiQAY03J-fZGOiKcRZXG6ZaDtUH70rdHJTCZQNnKatOLrm5vb9e25nvVpZ_c2_32k-Q"/>
+<div class="absolute top-4 left-4">
+<span class="bg-primary text-white px-4 py-1.5 rounded-full text-label-sm font-bold shadow-lg uppercase">Phổ Biến</span>
+</div>
+<button class="absolute top-4 right-4 w-10 h-10 bg-white/80 backdrop-blur rounded-full flex items-center justify-center text-secondary shadow-md hover:bg-secondary hover:text-white transition-colors">
+<span class="material-symbols-outlined">favorite</span>
+</button>
+</div>
+<div class="p-8">
+<div class="flex justify-between items-start mb-4">
+<h3 class="font-product-title text-2xl text-primary max-w-[70%]">Sơn Giả Gỗ Trên Tấm Xi Măng / Conwood</h3>
+<div class="flex items-center gap-1 bg-primary/10 text-primary px-2 py-1 rounded-md">
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="text-xs font-bold">4.9</span>
+</div>
+</div>
+<div class="flex items-center gap-4 text-on-surface-variant mb-6 text-sm">
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-base">shopping_bag</span> Đã bán 1.8k+</span>
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-base">eco</span> Thân thiện môi trường</span>
+</div>
+<div class="flex items-center justify-between gap-4">
+<div>
+<span class="block text-on-surface-variant text-xs line-through">380.000đ</span>
+<span class="text-primary font-price-lg text-2xl">305.000đ</span>
+</div>
+<button class="flex items-center gap-2 bg-secondary text-white px-6 py-3 rounded-xl font-bold hover:brightness-110 transition-colors active:scale-95">
+<span class="material-symbols-outlined">add_shopping_cart</span>
+                            Thêm vào giỏ
+                        </button>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Features Section -->
+<section class="py-section-padding bg-primary text-on-primary overflow-hidden relative">
+<div class="absolute top-0 right-0 w-64 h-64 bg-secondary/10 blur-[100px] rounded-full"></div>
+<div class="absolute bottom-0 left-0 w-64 h-64 bg-secondary/10 blur-[100px] rounded-full"></div>
+<div class="max-w-container-max mx-auto px-4 relative z-10">
+<div class="grid grid-cols-2 lg:grid-cols-4 gap-8">
+<div class="flex flex-col items-center text-center p-6 bg-white/5 rounded-3xl backdrop-blur-sm border border-white/10 hover:bg-white/10 transition-colors">
+<div class="w-16 h-16 bg-secondary rounded-2xl flex items-center justify-center mb-4 shadow-lg">
+<span class="material-symbols-outlined text-3xl">wb_sunny</span>
+</div>
+<h4 class="font-headline-lg text-lg mb-2">KHÁNG TIA UV</h4>
+<p class="text-sm opacity-70">Bảo vệ bề mặt khỏi tác hại khắc nghiệt của ánh nắng mặt trời.</p>
+</div>
+<div class="flex flex-col items-center text-center p-6 bg-white/5 rounded-3xl backdrop-blur-sm border border-white/10 hover:bg-white/10 transition-colors">
+<div class="w-16 h-16 bg-secondary rounded-2xl flex items-center justify-center mb-4 shadow-lg">
+<span class="material-symbols-outlined text-3xl">humidity_low</span>
+</div>
+<h4 class="font-headline-lg text-lg mb-2">CHỐNG RÊU MỐC</h4>
+<p class="text-sm opacity-70">Ngăn ngừa ẩm mốc, giữ cho bề mặt luôn sạch đẹp như mới.</p>
+</div>
+<div class="flex flex-col items-center text-center p-6 bg-white/5 rounded-3xl backdrop-blur-sm border border-white/10 hover:bg-white/10 transition-colors">
+<div class="w-16 h-16 bg-secondary rounded-2xl flex items-center justify-center mb-4 shadow-lg">
+<span class="material-symbols-outlined text-3xl">eco</span>
+</div>
+<h4 class="font-headline-lg text-lg mb-2">THÂN THIỆN</h4>
+<p class="text-sm opacity-70">An toàn cho sức khỏe gia đình và bảo vệ môi trường sống.</p>
+</div>
+<div class="flex flex-col items-center text-center p-6 bg-white/5 rounded-3xl backdrop-blur-sm border border-white/10 hover:bg-white/10 transition-colors">
+<div class="w-16 h-16 bg-secondary rounded-2xl flex items-center justify-center mb-4 shadow-lg">
+<span class="material-symbols-outlined text-3xl">verified</span>
+</div>
+<h4 class="font-headline-lg text-lg mb-2">ĐỘ BỀN 10 NĂM</h4>
+<p class="text-sm opacity-70">Cam kết chất lượng màu sắc thách thức thời gian.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Social Proof (TikTok Style) -->
+<section class="py-section-padding px-4 bg-surface">
+<div class="max-w-container-max mx-auto">
+<h2 class="font-headline-lg text-3xl md:text-4xl text-center mb-12 flex items-center justify-center gap-3">
+<span class="material-symbols-outlined text-primary text-4xl">thumb_up</span>
+            KHÁCH HÀNG NÓI GÌ VỀ LOTUS?
+        </h2>
+<div class="grid grid-cols-1 md:grid-cols-3 lg:grid-cols-4 gap-6">
+<!-- TikTok Review 1 -->
+<div class="bg-surface-container-highest rounded-2xl p-6 shadow-md border-b-4 border-primary relative">
+<div class="flex items-center gap-3 mb-4">
+<div class="w-12 h-12 rounded-full overflow-hidden bg-primary-fixed">
+<img alt="User" class="w-full h-full" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAK5gKMT_lHnzcMWb3xsYue6Ewje91Fw3YF7yTRZw1p1B70y9AtNWLF3RlSLRTTtUG-aPGkESMT4mt4DIsNT78bkpXRGYA7sEtzc5LRnupGTIgxD4DKsHMes7Hq1idGR678QDLexI3YOqyDHtvMcGuvfF_QR-WrbRILVcfyMfBovzgYldJ5WoRDPvw7j_MC8K6yg7VTrOoVS1EP6xsNwhdB7e06hIPq9HY2dVo0u5tWtuTB6gLSaJXRmDIEqmZxXLVd88XzX1TOy-k"/>
+</div>
+<div>
+<p class="font-bold text-sm">hoang_nam_design</p>
+<p class="text-[10px] text-on-surface-variant">2 giờ trước</p>
+</div>
+<span class="ml-auto text-primary text-sm font-bold flex items-center"><span class="material-symbols-outlined text-sm">favorite</span> 1.2k</span>
+</div>
+<p class="text-sm leading-relaxed mb-4">"Sơn lên nhìn không khác gì gỗ thật luôn mọi người ơi! Tiết kiệm được cả đống tiền mà nhà lại sang hẳn lên. 10 điểm không có nhưng! #sonlotus #noithatdep"</p>
+<div class="rounded-xl overflow-hidden h-40">
+<img class="w-full h-full object-cover" data-alt="A detailed photo of a beautiful wooden wall" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAcIqNjDWqRY_z0Hw62T7o6tB5Fw_wC9G1omMPTn94L7fbLADMRwILMCWTX0-MyL1T43_iE8BY-pCSuRmjZRD6Rlfs-VgkR5liABvQ-r4EuXncr9Ier8FIFwspgsPdIzBHsdjsL-qPo8C-Qe9Nz6Rz28WhIdmAo0PzPnj9NHNR8fJW7gKIU_WLYaD-cFedB5ydNoo-tQ2VKoc6IobRtocXeML2Dooljljg3KDVUnTtnrngGY7KvKmozA24-RaYo03g1RrqOF3k3NAc"/>
+</div>
+</div>
+<!-- TikTok Review 2 -->
+<div class="bg-surface-container-highest rounded-2xl p-6 shadow-md border-b-4 border-primary relative">
+<div class="flex items-center gap-3 mb-4">
+<div class="w-12 h-12 rounded-full overflow-hidden bg-primary-fixed">
+<img alt="User" class="w-full h-full" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAKl_EcCHzJG4kfPXBdkkNCEjxx-1UAXmvsteA6AF3phSrsLCkArAvjkGXoEUZgMcvGY2RISAcl8qvQ-EtBlMwKCZeQKofUxA7kJ_qXvJKaV9IldxLHJ_19AJzaXGWFdDVCdIu9hXAFlqYC2ReNgqoezJOF7rHVsHmFWCNyb6VgCi_fA2WEclOoXhPHAr-X1ys0GUATeMJVXsxQc8jAMTOWZJuIDF9cmQqTgVQwdOsHvWOhElsUVpNY-sztHRPpyG7Lu68vPxWZMN0"/>
+</div>
+<div>
+<p class="font-bold text-sm">villa_house_99</p>
+<p class="text-[10px] text-on-surface-variant">Hôm qua</p>
+</div>
+<span class="ml-auto text-primary text-sm font-bold flex items-center"><span class="material-symbols-outlined text-sm">favorite</span> 850</span>
+</div>
+<p class="text-sm leading-relaxed mb-4">"Dùng cho cổng sắt ở ngoài trời hơn 1 năm rồi mà màu vẫn y như cũ. Rất hài lòng với chất lượng sơn Lotus. Sẽ ủng hộ dài dài!"</p>
+<div class="rounded-xl overflow-hidden h-40">
+<img class="w-full h-full object-cover" data-alt="Gate with wood-like finish" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAEgdeKr0L1NauVYKf5WsUKVxEURl2ncxpBcLCdDisZiLHTv80A4wREQ2DRxo7DEK7Zr8_8GDm9EvVbSmT9yzYnqFcJRn1FOXgdA31AOvBriJdf6twlr4wBKf8rvlUKqkdt1kMMHV9qO57W2uTq3jR5hC8iZi9uhn4IctqlVMmhrdT1rRgkKG1H_XTiL22Lhjr0uK46ngq7fGsGkBUC3ZVQpm7wO7iILqnOaViQUwzb9eeqO5dUgOezzuH46qZnA1FvBcqP7zq8QPk"/>
+</div>
+</div>
+<!-- Review 3 -->
+<div class="hidden md:block bg-surface-container-highest rounded-2xl p-6 shadow-md border-b-4 border-primary relative">
+<div class="flex items-center gap-3 mb-4">
+<div class="w-12 h-12 rounded-full overflow-hidden bg-primary-fixed">
+<img alt="User" class="w-full h-full" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC41xPpxjzINyNv6xk6XeG_-bLenuCIZNBri8IDfXL6JJCz7i_Z-5lxMTNHVhSVJi0pEaVHHhZwYlkNfOAms2NQpB9TCr-66W88BVQCG5lLjdfuKSt395_Kfd0ZWDPnU8DDDkwaR290o2KgSXt_zMiQQhyDZV9ywpkLxWrNSHsAkcz2QMBrEOvc_gl1_HVvALTngl4l0dkDooK4QdKiMqyR2Dep3Vfe8w3oqG_Izos2YZzzweZ3tS3KkAus6i7Ii9nSSugadAv2hMc"/>
+</div>
+<div>
+<p class="font-bold text-sm">kts_minh_quan</p>
+<p class="text-[10px] text-on-surface-variant">3 ngày trước</p>
+</div>
+<span class="ml-auto text-primary text-sm font-bold flex items-center"><span class="material-symbols-outlined text-sm">favorite</span> 2.1k</span>
+</div>
+<p class="text-sm leading-relaxed mb-4">"Là KTS mình luôn tin dùng Lotus cho các công trình cao cấp. Độ hoàn thiện cực tốt, vân gỗ tự nhiên và màu sắc rất chuẩn Tây."</p>
+<div class="rounded-xl overflow-hidden h-40">
+<img class="w-full h-full object-cover" data-alt="Modern house wood-effect" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBPCEtUcs2GsYjYCsupYDPcUgm97dfDdFltEog4xSxNE4Fo6SJagfrXZOmIlqdbJHAOIy5LlTZjKjOBx2rlYPQPkutKm_WiAGCc_SCbOpL_eajNWuxpJquxqWwSoYdiUY7QbEy9q7oGbEneXoYH3UEZUCoaYjWxdBSMNHDQAsWCbXBihIgo12WhtW5OHlE0934Fhvu0b7vDe3Onyk1kcFJDfocBgoDbys871Oe9uBOjuynf8yh8ZCoHkTuYr_lI8LxA_0H2-f265VM"/>
+</div>
+</div>
+<!-- Review 4 -->
+<div class="hidden lg:block bg-surface-container-highest rounded-2xl p-6 shadow-md border-b-4 border-primary relative">
+<div class="flex items-center gap-3 mb-4">
+<div class="w-12 h-12 rounded-full overflow-hidden bg-primary-fixed">
+<img alt="User" class="w-full h-full" src="https://lh3.googleusercontent.com/aida-public/AB6AXuARkt8PNebkRbZ2EmlTJHkPTPQModB9DXTpYkCiwuuE1NjpVU7iXINubLzihyHp8F9QeyBbZWIQbebbUrw-wDv_mFtOp5rVfhd3rtFqmxlZ1jBwnNTKx_FMk5TQcs6sSnFREhPrJGFhsY0Wvyr2k6nm2sqj4aBgUgUZbXGBZOLiCcO6JvZ3aEbcBq2SZPMUXvPzhx7WCWMRdppV4TTY_1NlV5mL_xLQtTWSM0fRXEAHkb23lo3PaLg6fQXIlnPi-0PV76FHbpug5kw"/>
+</div>
+<div>
+<p class="font-bold text-sm">me_yeu_bep</p>
+<p class="text-[10px] text-on-surface-variant">5 ngày trước</p>
+</div>
+<span class="ml-auto text-primary text-sm font-bold flex items-center"><span class="material-symbols-outlined text-sm">favorite</span> 456</span>
+</div>
+<p class="text-sm leading-relaxed mb-4">"Vừa sơn lại bộ bàn ghế cũ bằng sơn Lotus, chồng khen nức nở tưởng mới mua bộ mới tiền triệu. Sơn dễ làm lắm, chị em cũng tự sơn được nha."</p>
+<div class="rounded-xl overflow-hidden h-40">
+<img class="w-full h-full object-cover" data-alt="DIY painting furniture" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAJXe4icJg8F2xKnplW6Riw2aV2vbdhE0bThrE3FtGIhftaQTMmaSKAEIy--dCXXn5lj3sctFLKdRJWaAhFEB7BCUrsGuWbqz366j8iDHgXhvcpAGZHbWZq2mDp64X5sIQIoOQ0v7zczNdsSbzyHOfa_V_jEpAXjfc742mUQG3XD7Mwl6gKaBZe19FJaxAf2R1201gqxM4sp6pNxOmtdp4rDmTIFUjvoFekh3Ua_V8ZPwUpaVMev_oJWS7kSUKA3JVmwM7efRw-4OA"/>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Checkout Form -->
+<section class="py-section-padding bg-surface-container-low px-4">
+<div class="max-w-4xl mx-auto bg-surface-container-lowest rounded-[2.5rem] shadow-2xl overflow-hidden border border-outline-variant flex flex-col md:flex-row">
+<div class="md:w-5/12 bg-primary p-12 text-on-primary flex flex-col justify-center">
+<h2 class="font-display-lg text-3xl mb-6 uppercase">ĐẶT HÀNG NHẬN ƯU ĐÃI</h2>
+<p class="opacity-80 mb-8 font-body-md">Điền thông tin bên dưới để nhận được tư vấn kỹ thuật MIỄN PHÍ và voucher giảm giá 20% cho đơn hàng đầu tiên.</p>
+<ul class="space-y-4">
+<li class="flex items-center gap-3">
+<span class="material-symbols-outlined text-secondary">check_circle</span>
+<span>Giao hàng thần tốc 2-4h</span>
+</li>
+<li class="flex items-center gap-3">
+<span class="material-symbols-outlined text-secondary">check_circle</span>
+<span>Đội ngũ kỹ thuật hỗ trợ 24/7</span>
+</li>
+<li class="flex items-center gap-3">
+<span class="material-symbols-outlined text-secondary">check_circle</span>
+<span>Đổi trả miễn phí trong 7 ngày</span>
+</li>
+</ul>
+</div>
+<div class="md:w-7/12 p-12">
+<form class="space-y-6">
+<div>
+<label class="block text-sm font-bold text-on-surface-variant uppercase mb-2">Họ và tên của bạn</label>
+<input class="w-full bg-surface border-outline-variant rounded-xl py-3 px-4 focus:ring-secondary focus:border-secondary transition-all" placeholder="Nguyễn Văn A" type="text"/>
+</div>
+<div>
+<label class="block text-sm font-bold text-on-surface-variant uppercase mb-2">Số điện thoại liên hệ</label>
+<input class="w-full bg-surface border-outline-variant rounded-xl py-3 px-4 focus:ring-secondary focus:border-secondary transition-all" placeholder="090x xxx xxx" type="tel"/>
+</div>
+<div>
+<label class="block text-sm font-bold text-on-surface-variant uppercase mb-2">Loại bề mặt cần sơn</label>
+<select class="w-full bg-surface border-outline-variant rounded-xl py-3 px-4 focus:ring-secondary focus:border-secondary transition-all">
+<option>Kim Loại (Sắt, Inox, Nhôm...)</option>
+<option>Tấm Xi Măng / Bê Tông</option>
+<option>Gỗ Tự Nhiên (Phục hồi)</option>
+<option>Khác</option>
+</select>
+</div>
+<button class="w-full bg-secondary text-on-secondary font-headline-lg py-4 rounded-xl shadow-xl shadow-secondary/20 hover:brightness-110 active:scale-[0.98] transition-all uppercase tracking-widest">MUA NGAY - GIẢM 20%</button>
+<p class="text-center text-[10px] text-on-surface-variant opacity-60">Thông tin của bạn được bảo mật tuyệt đối theo chính sách của Lotus</p>
+</form>
+</div>
+</div>
+</section>
+<!-- Footer -->
+<footer class="bg-primary-container py-section-padding text-white">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-gutter px-4 max-w-container-max mx-auto">
+<div class="col-span-1 md:col-span-1">
+<img alt="Lotus Logo" class="h-14 w-auto object-contain mb-6 invert brightness-0" src="https://lh3.googleusercontent.com/aida/ADBb0ugvN8haWQ9uzozUdK3iOyL752CD05Qr5t1tfNkEFO798wIoUkDM8BEcku0DYRd5AmhITMWUUlntzwzuPz15UsBaOq4QAfGQPX8iy0EX5xp_7PmjPcbI_LzPN1d5uNoajrcRLtkj_Sg9GXk20PTGooeDGvplB3BrZDUgCr6lM68YB-RC4m9daY-AZZwbJYo41pAbCSN5VK1np5ixCmiecuTTZmuUcRiCZK_NAiRTia6CEqpVo2qCACWdh-6sCiud-KsfUZMg7IhAKw"/>
+<p class="text-sm leading-relaxed mb-6 opacity-80">Chuyên cung cấp các giải pháp sơn phủ cao cấp, kiến tạo vẻ đẹp đẳng cấp cho ngôi nhà của bạn. Sản phẩm đạt tiêu chuẩn quốc tế.</p>
+<div class="flex gap-4">
+<a class="w-10 h-10 bg-white/10 rounded-full flex items-center justify-center hover:bg-secondary hover:text-white transition-all" href="#"><span class="material-symbols-outlined">public</span></a>
+<a class="w-10 h-10 bg-white/10 rounded-full flex items-center justify-center hover:bg-secondary hover:text-white transition-all" href="#"><span class="material-symbols-outlined">video_library</span></a>
+<a class="w-10 h-10 bg-white/10 rounded-full flex items-center justify-center hover:bg-secondary hover:text-white transition-all" href="#"><span class="material-symbols-outlined">mail</span></a>
+</div>
+</div>
+<div>
+<h4 class="font-bold text-white uppercase mb-6 tracking-wider">Về chúng tôi</h4>
+<ul class="space-y-3 text-sm">
+<li><a class="text-white/70 hover:text-white transition-colors" href="#">Giới thiệu Lotus</a></li>
+<li><a class="text-white/70 hover:text-white transition-colors" href="#">Chứng nhận chất lượng</a></li>
+<li><a class="text-white/70 hover:text-white transition-colors" href="#">Tuyển dụng</a></li>
+<li><a class="text-white/70 hover:text-white transition-colors" href="#">Liên hệ</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-bold text-white uppercase mb-6 tracking-wider">Hỗ trợ khách hàng</h4>
+<ul class="space-y-3 text-sm">
+<li><a class="text-white/70 hover:text-white transition-colors" href="#">Chính sách bảo hành</a></li>
+<li><a class="text-white/70 hover:text-white transition-colors" href="#">Hướng dẫn thi công</a></li>
+<li><a class="text-white/70 hover:text-white transition-colors" href="#">Câu hỏi thường gặp</a></li>
+<li><a class="text-white/70 hover:text-white transition-colors" href="#">Đại lý ủy quyền</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-bold text-white uppercase mb-6 tracking-wider">Bản tin</h4>
+<p class="text-xs mb-4 opacity-70">Đăng ký để nhận báo giá dự án và ưu đãi mới nhất.</p>
+<div class="flex gap-2">
+<input class="bg-white/10 border-none rounded-lg flex-1 py-2 px-3 text-sm focus:ring-1 focus:ring-secondary text-white placeholder-white/50" placeholder="Email của bạn" type="email"/>
+<button class="bg-secondary text-white p-2 rounded-lg"><span class="material-symbols-outlined text-sm">send</span></button>
+</div>
+</div>
+</div>
+<div class="max-w-container-max mx-auto px-4 mt-16 pt-8 border-t border-white/10 text-center">
+<p class="text-xs opacity-60">© 2024 Sơn Giả Gỗ Lotus. Kiến tạo vẻ đẹp đẳng cấp villa. All rights reserved.</p>
+</div>
+</footer>
+<!-- Mobile Bottom Nav -->
+<div class="fixed bottom-0 left-0 w-full z-50 flex justify-around items-center py-2 px-4 md:hidden shadow-[0_-4px_12px_rgba(0,0,0,0.1)] bg-surface dark:bg-inverse-surface rounded-t-xl">
+<a class="flex flex-col items-center justify-center text-primary font-bold" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">home</span>
+<span class="font-label-sm text-label-sm">Trang Chủ</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant" href="#">
+<span class="material-symbols-outlined">storefront</span>
+<span class="font-label-sm text-label-sm">Cửa Hàng</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant" href="#">
+<span class="material-symbols-outlined">shopping_bag</span>
+<span class="font-label-sm text-label-sm">Giỏ Hàng</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant" href="#">
+<span class="material-symbols-outlined">chat</span>
+<span class="font-label-sm text-label-sm">Tư Vấn</span>
+</a>
+</div>
+<!-- Sticky Action Buttons -->
+<div class="fixed bottom-20 md:bottom-8 right-4 md:right-8 flex flex-col gap-3 z-[60]">
+<button class="w-14 h-14 md:w-16 md:h-16 bg-blue-600 text-white rounded-full flex items-center justify-center shadow-2xl hover:scale-110 active:scale-95 transition-all group relative">
+<span class="material-symbols-outlined text-2xl md:text-3xl" style="font-variation-settings: 'FILL' 1;">chat</span>
+<span class="absolute right-full mr-4 bg-white text-blue-600 px-4 py-2 rounded-xl text-sm font-bold shadow-xl whitespace-nowrap opacity-0 group-hover:opacity-100 transition-opacity hidden md:block">Chat với chuyên gia</span>
+</button>
+<button class="bg-secondary text-white px-6 py-4 rounded-full font-headline-lg-mobile shadow-2xl shadow-secondary/30 hover:scale-105 active:scale-95 transition-all uppercase tracking-wider flex items-center gap-3">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">shopping_cart</span>
+<span class="hidden md:inline">MUA NGAY -20%</span>
+</button>
+</div>
+</body></html>
